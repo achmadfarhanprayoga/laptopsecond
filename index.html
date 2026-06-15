@@ -1,0 +1,735 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="TechSecond Store - Toko Online Terpercaya Jual Beli Laptop Second/Bekas Premium Berkualitas Tinggi. Dapatkan Laptop ASUS, Lenovo, HP, Dell, Acer, MacBook Like New Bergaransi."
+    />
+    <title>
+      TechSecond Store - Laptop Second Premium Berkualitas & Bergaransi
+    </title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Sticky Navigation Bar -->
+    <header class="navbar-header" id="navbar">
+      <div class="nav-container">
+        <a href="#" class="nav-logo" id="nav-logo-btn">
+          <i class="fa-solid fa-laptop-code neon-text"></i>
+          <span class="logo-text"
+            >Tech<span class="highlight-text">Second</span></span
+          >
+        </a>
+
+        <nav class="nav-menu" id="nav-menu">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="#catalog" class="nav-link" id="nav-link-catalog"
+                >Catalog</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="#about" class="nav-link" id="nav-link-about">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="#alamat" class="nav-link" id="nav-link-alamat">Alamat</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="nav-actions">
+          <a href="#catalog" class="btn btn-secondary nav-cta-btn"
+            >Cari Laptop</a
+          >
+          <button
+            class="hamburger"
+            id="hamburger-menu"
+            aria-label="Toggle menu"
+          >
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-bg-glow"></div>
+      <div class="hero-container">
+        <div class="hero-content scroll-reveal">
+          <span class="badge-tag"
+            ><i class="fa-solid fa-circle-check"></i> 100% Teruji &
+            Bergaransi</span
+          >
+          <h1 class="hero-title">
+            Laptop Second Pilihan <br /><span class="gradient-text"
+              >Kualitas Ternama.</span
+            >
+          </h1>
+          <p class="hero-subtitle">
+            Miliki laptop impian dengan performa maksimal dan harga yang jauh
+            lebih hemat. Setiap unit di TechSecond Store melewati 25+ titik
+            pemeriksaan ketat oleh teknisi ahli kami.
+          </p>
+          <div class="hero-buttons">
+            <a href="#catalog" class="btn btn-primary btn-lg"
+              ><i class="fa-solid fa-bag-shopping"></i> Jelajahi Katalog</a
+            >
+            <a href="#about" class="btn btn-outline btn-lg">Tentang Kami</a>
+          </div>
+        </div>
+        <div class="hero-image-wrapper scroll-reveal">
+          <div class="hero-image-card">
+            <img
+              src="https://asani.co.id/wp-content/uploads/2023/08/ezgif.com-resize-4-1.jpg"
+              alt="Premium Used Laptop TechSecond"
+              class="hero-img"
+            />
+            <div class="hero-badge hero-badge-1">
+              <i class="fa-solid fa-star gold-text"></i>
+              <div>
+                <h4>Kondisi 98%++</h4>
+                <p>Like New Mulus</p>
+              </div>
+            </div>
+            <div class="hero-badge hero-badge-2">
+              <i class="fa-solid fa-shield-halved blue-text"></i>
+              <div>
+                <h4>Garansi Toko</h4>
+                <p>Full 3 Bulan</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog Section -->
+    <section class="catalog-section" id="catalog">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tagline">Koleksi Laptop Pilihan</span>
+          <h2 class="section-title">Katalog Laptop Premium</h2>
+          <p class="section-subtitle">
+            Temukan laptop bekas berkualitas tinggi dari berbagai merek
+            terkemuka dengan kondisi fisik mulus dan performa mesin 100% prima.
+          </p>
+        </div>
+
+        <!-- Brand Filter Buttons -->
+        <div class="filter-wrapper scroll-reveal">
+          <button class="filter-btn active" data-filter="all">
+            Semua Merek
+          </button>
+          <button class="filter-btn" data-filter="macbook">
+            <i class="fa-brands fa-apple"></i> MacBook
+          </button>
+          <button class="filter-btn" data-filter="asus">ASUS</button>
+          <button class="filter-btn" data-filter="lenovo">Lenovo</button>
+          <button class="filter-btn" data-filter="hp">HP</button>
+          <button class="filter-btn" data-filter="dell">Dell</button>
+          <button class="filter-btn" data-filter="acer">Acer</button>
+        </div>
+
+        <!-- Grid Laptop Catalog -->
+        <div class="catalog-grid" id="laptop-grid">
+          <!-- Laptop Cards will be generated dynamically by JavaScript -->
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="about-bg-glow"></div>
+      <div class="container">
+        <div class="about-wrapper">
+          <div class="about-content scroll-reveal">
+            <span class="section-tagline">Siapa Kami</span>
+            <h2 class="section-title">TechSecond Store</h2>
+            <p class="about-desc-primary">
+              Kami adalah penyedia laptop bekas premium terpercaya yang
+              berkomitmen menghadirkan perangkat komputasi berkualitas tinggi
+              dengan harga yang masuk akal.
+            </p>
+            <p class="about-desc-secondary">
+              Setiap laptop yang masuk ke inventory kami melalui serangkaian
+              pengujian perangkat keras (hardware) dan perangkat lunak
+              (software) secara menyeluruh. Kami memastikan Anda mendapatkan
+              laptop siap pakai yang tangguh, andal, dan bergaransi seperti
+              membeli baru.
+            </p>
+
+            <!-- Statistics Counter Container -->
+            <div class="stats-grid" id="stats-counter-section">
+              <div class="stat-card">
+                <h3 class="stat-number" data-target="1000">0</h3>
+                <span class="stat-plus">+</span>
+                <p class="stat-label">Laptop Terjual</p>
+              </div>
+              <div class="stat-card">
+                <h3 class="stat-number" data-target="500">0</h3>
+                <span class="stat-plus">+</span>
+                <p class="stat-label">Pelanggan Puas</p>
+              </div>
+              <div class="stat-card">
+                <h3 class="stat-number" data-target="5">0</h3>
+                <span class="stat-plus"></span>
+                <p class="stat-label">Tahun Pengalaman</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-features scroll-reveal">
+            <h3 class="features-title">Mengapa Memilih Kami?</h3>
+            <div class="features-grid">
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fa-solid fa-circle-check"></i>
+                </div>
+                <div class="feature-info">
+                  <h4>Kualitas Terjamin (QC Pass)</h4>
+                  <p>
+                    Setiap laptop telah melalui pengecekan menyeluruh pada 25+
+                    titik fungsi perangkat keras.
+                  </p>
+                </div>
+              </div>
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fa-solid fa-shield-heart"></i>
+                </div>
+                <div class="feature-info">
+                  <h4>Garansi Toko Resmi</h4>
+                  <p>
+                    Jaminan keamanan transaksi dengan garansi mesin dan hardware
+                    toko selama 3 bulan penuh.
+                  </p>
+                </div>
+              </div>
+              <div class="feature-card">
+                <div class="feature-icon"><i class="fa-solid fa-tags"></i></div>
+                <div class="feature-info">
+                  <h4>Harga Paling Bersahabat</h4>
+                  <p>
+                    Dapatkan laptop berkualitas premium dengan penghematan
+                    hingga 50% dibanding harga barunya.
+                  </p>
+                </div>
+              </div>
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fa-solid fa-laptop"></i>
+                </div>
+                <div class="feature-info">
+                  <h4>Banyak Pilihan Merek</h4>
+                  <p>
+                    Kami menyediakan berbagai varian laptop mulai dari office,
+                    pelajar, bisnis, hingga gaming kelas atas.
+                  </p>
+                </div>
+              </div>
+              <div class="feature-card">
+                <div class="feature-icon">
+                  <i class="fa-solid fa-truck-fast"></i>
+                </div>
+                <div class="feature-info">
+                  <h4>Pengiriman Seluruh Indonesia</h4>
+                  <p>
+                    Layanan kirim ke seluruh nusantara dengan packing kayu dan
+                    asuransi penuh untuk jaminan keamanan.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Alamat Section -->
+    <section class="alamat-section" id="alamat">
+      <div class="container">
+        <div class="section-header scroll-reveal">
+          <span class="section-tagline">Temukan Toko Fisik Kami</span>
+          <h2 class="section-title">Lokasi & Kontak</h2>
+          <p class="section-subtitle">
+            Silakan datang langsung ke showroom kami untuk melihat unit,
+            berkonsultasi, dan mencoba laptop secara langsung.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <!-- Kontak Information Card -->
+          <div class="contact-info-card scroll-reveal">
+            <h3 class="contact-card-title">TechSecond Hub</h3>
+            <div class="contact-details-list">
+              <div class="contact-detail-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-location-dot"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>Alamat Toko</h4>
+                  <p>Jl. Teknologi Raya No. 42, Blok B, Jakarta Barat, 11530</p>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="contact-icon">
+                  <i class="fa-brands fa-whatsapp"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>Nomor WhatsApp</h4>
+                  <p>+62 812-3456-7890</p>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-clock"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>Jam Operasional</h4>
+                  <p>
+                    Senin - Sabtu: 09.00 - 20.00 WIB<br />Minggu: 11.00 - 17.00
+                    WIB
+                  </p>
+                </div>
+              </div>
+              <div class="contact-detail-item">
+                <div class="contact-icon">
+                  <i class="fa-solid fa-envelope"></i>
+                </div>
+                <div class="contact-text">
+                  <h4>Alamat Email</h4>
+                  <p>support@techsecond.com</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="#" class="social-btn" aria-label="Facebook"
+                ><i class="fa-brands fa-facebook-f"></i
+              ></a>
+              <a href="#" class="social-btn" aria-label="Instagram"
+                ><i class="fa-brands fa-instagram"></i
+              ></a>
+              <a href="#" class="social-btn" aria-label="YouTube"
+                ><i class="fa-brands fa-youtube"></i
+              ></a>
+              <a href="#" class="social-btn" aria-label="TikTok"
+                ><i class="fa-brands fa-tiktok"></i
+              ></a>
+            </div>
+
+            <a
+              href="https://wa.me/6281234567890?text=Halo%20TechSecond%20Store%2C%20saya%20ingin%20bertanya%20tentang%20unit%20laptop%20second%20yang%20tersedia."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp-direct"
+            >
+              <i class="fa-brands fa-whatsapp"></i> Hubungi via WhatsApp
+            </a>
+          </div>
+
+          <!-- Google Maps Frame -->
+          <div class="map-container-wrapper scroll-reveal">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!11m18!1m12!1m3!1d3966.6508928421867!2d106.77977467584102!3d-6.177465960530752!2m3!1f0!2f0!3f0!2m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e69f65809796c85%3A0xc3b44b5006929a0e!2sMal%20Taman%20Anggrek!5e0!3m2!1sid!2sid!4v1700000000000!5m2!1sid!2sid"
+              class="google-map-iframe"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="TechSecond Store Location Map"
+            >
+            </iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">
+            <i class="fa-solid fa-laptop-code neon-text"></i>
+            <span class="logo-text"
+              >Tech<span class="highlight-text">Second</span></span
+            >
+          </a>
+          <p>
+            Destinasi belanja laptop second premium terbaik di Indonesia.
+            Memberikan performa layaknya laptop baru dengan harga terjangkau.
+          </p>
+        </div>
+        <div class="footer-links">
+          <h4>Menu Navigasi</h4>
+          <ul>
+            <li><a href="#hero">Beranda</a></li>
+            <li><a href="#catalog">Catalog Produk</a></li>
+            <li><a href="#about">Tentang Toko</a></li>
+            <li><a href="#alamat">Lokasi & Alamat</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>
+            Langganan untuk mendapatkan informasi ketersediaan unit laptop
+            terbaru & promo menarik.
+          </p>
+          <form
+            class="newsletter-form"
+            onsubmit="
+              event.preventDefault();
+              alert('Terima kasih telah berlangganan!');
+              this.reset();
+            "
+          >
+            <input
+              type="email"
+              placeholder="Alamat Email Anda"
+              required
+              aria-label="Email Address"
+            />
+            <button type="submit" aria-label="Subscribe">
+              <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>
+          &copy; 2026 TechSecond Store. Hak Cipta Dilindungi Undang-Undang.
+          Didesain secara premium.
+        </p>
+      </div>
+    </footer>
+
+    <!-- MODAL POPUP: DETAIL PRODUK -->
+    <div class="modal-overlay" id="product-detail-modal">
+      <div class="modal-card detail-modal-card">
+        <button
+          class="modal-close"
+          id="close-detail-modal"
+          aria-label="Close detail modal"
+        >
+          &times;
+        </button>
+        <div class="detail-modal-body" id="detail-modal-content">
+          <!-- Content generated dynamically in script.js -->
+        </div>
+      </div>
+    </div>
+
+    <!-- MODAL POPUP: CHECKOUT FORM -->
+    <div class="modal-overlay" id="checkout-modal">
+      <div class="modal-card checkout-modal-card">
+        <button
+          class="modal-close"
+          id="close-checkout-modal"
+          aria-label="Close checkout modal"
+        >
+          &times;
+        </button>
+        <h3 class="checkout-modal-title">Form Pemesanan Laptop</h3>
+
+        <form id="checkout-form" class="checkout-form-grid" novalidate>
+          <!-- Kiri: Informasi Pembeli -->
+          <div class="checkout-form-left">
+            <h4 class="form-section-title">
+              <i class="fa-solid fa-user-pen"></i> Informasi Pembeli
+            </h4>
+
+            <div class="form-group">
+              <label for="buyer-name"
+                >Nama Lengkap <span class="required">*</span></label
+              >
+              <input
+                type="text"
+                id="buyer-name"
+                name="buyer-name"
+                placeholder="Masukkan nama lengkap Anda"
+                required
+              />
+              <span class="error-message" id="name-error"
+                >Nama wajib diisi</span
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="buyer-whatsapp"
+                >Nomor WhatsApp <span class="required">*</span></label
+              >
+              <input
+                type="tel"
+                id="buyer-whatsapp"
+                name="buyer-whatsapp"
+                placeholder="Contoh: 081234567890"
+                required
+              />
+              <span class="error-message" id="whatsapp-error"
+                >Nomor WhatsApp tidak valid (Gunakan format angka saja, minimal
+                10 digit)</span
+              >
+            </div>
+
+            <div class="form-group">
+              <label for="buyer-address"
+                >Alamat Lengkap Pengiriman
+                <span class="required">*</span></label
+              >
+              <textarea
+                id="buyer-address"
+                name="buyer-address"
+                rows="3"
+                placeholder="Tuliskan alamat lengkap beserta kota, provinsi, dan kode pos"
+                required
+              ></textarea>
+              <span class="error-message" id="address-error"
+                >Alamat pengiriman wajib diisi</span
+              >
+            </div>
+          </div>
+
+          <!-- Kanan: Informasi Produk & Pembayaran -->
+          <div class="checkout-form-right">
+            <h4 class="form-section-title">
+              <i class="fa-solid fa-cart-shopping"></i> Rincian Produk
+            </h4>
+
+            <div class="checkout-product-summary">
+              <div class="summary-img-wrapper">
+                <img src="" alt="Selected Laptop" id="checkout-product-img" />
+              </div>
+              <div class="summary-details">
+                <h5 id="checkout-product-name">Nama Laptop</h5>
+                <p class="summary-specs" id="checkout-product-specs">
+                  Specs singkat...
+                </p>
+                <p class="summary-price" id="checkout-product-price">Rp 0</p>
+              </div>
+            </div>
+
+            <div class="form-group qty-group">
+              <label for="checkout-quantity">Jumlah Pembelian</label>
+              <div class="quantity-controller">
+                <button type="button" class="qty-btn" id="qty-minus">
+                  <i class="fa-solid fa-minus"></i>
+                </button>
+                <input
+                  type="number"
+                  id="checkout-quantity"
+                  value="1"
+                  min="1"
+                  max="5"
+                  readonly
+                />
+                <button type="button" class="qty-btn" id="qty-plus">
+                  <i class="fa-solid fa-plus"></i>
+                </button>
+              </div>
+              <span class="error-message" id="quantity-error"
+                >Maksimal pemesanan 5 unit</span
+              >
+            </div>
+
+            <hr class="form-divider" />
+
+            <h4 class="form-section-title">
+              <i class="fa-solid fa-credit-card"></i> Metode Pembayaran
+            </h4>
+            <div class="payment-methods-grid">
+              <!-- Transfer Bank -->
+              <div class="payment-method-card" data-method="BCA">
+                <div class="payment-icon">
+                  <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div class="payment-name">Transfer BCA</div>
+              </div>
+              <div class="payment-method-card" data-method="BRI">
+                <div class="payment-icon">
+                  <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div class="payment-name">Transfer BRI</div>
+              </div>
+              <div class="payment-method-card" data-method="Mandiri">
+                <div class="payment-icon">
+                  <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div class="payment-name">Transfer Mandiri</div>
+              </div>
+              <div class="payment-method-card" data-method="BNI">
+                <div class="payment-icon">
+                  <i class="fa-solid fa-building-columns"></i>
+                </div>
+                <div class="payment-name">Transfer BNI</div>
+              </div>
+              <!-- E-Wallet -->
+              <div class="payment-method-card" data-method="Dana">
+                <div class="payment-icon">
+                  <i class="fa-solid fa-wallet"></i>
+                </div>
+                <div class="payment-name">E-Wallet DANA</div>
+              </div>
+              <div class="payment-method-card" data-method="OVO">
+                <div class="payment-icon">
+                  <i class="fa-solid fa-wallet"></i>
+                </div>
+                <div class="payment-name">E-Wallet OVO</div>
+              </div>
+              <div class="payment-method-card" data-method="GoPay">
+                <div class="payment-icon">
+                  <i class="fa-solid fa-wallet"></i>
+                </div>
+                <div class="payment-name">E-Wallet GoPay</div>
+              </div>
+              <div class="payment-method-card" data-method="ShopeePay">
+                <div class="payment-icon">
+                  <i class="fa-solid fa-wallet"></i>
+                </div>
+                <div class="payment-name">ShopeePay</div>
+              </div>
+              <!-- COD -->
+              <div class="payment-method-card" data-method="COD">
+                <div class="payment-icon">
+                  <i class="fa-solid fa-hand-holding-dollar"></i>
+                </div>
+                <div class="payment-name">COD (Bayar di Tempat)</div>
+              </div>
+            </div>
+            <span class="error-message" id="payment-error"
+              >Pilih salah satu metode pembayaran</span
+            >
+
+            <!-- Payment details area (displays bank numbers dynamically) -->
+            <div
+              class="payment-details-box"
+              id="payment-details-info"
+              style="display: none"
+            >
+              <p class="payment-info-text">
+                Silakan transfer pembayaran Anda ke rekening berikut:
+              </p>
+              <div class="bank-info-row">
+                <span class="bank-label" id="selected-bank-name">Bank BCA</span>
+                <strong class="bank-number" id="selected-bank-number"
+                  >123-456-7890</strong
+                >
+                <button
+                  type="button"
+                  class="btn-copy"
+                  id="copy-bank-num"
+                  aria-label="Copy Account Number"
+                >
+                  <i class="fa-regular fa-copy"></i> Salin
+                </button>
+              </div>
+              <p class="bank-holder">
+                Atas Nama: <strong>PT TECHSECOND MEDIA UTAMA</strong>
+              </p>
+            </div>
+
+            <hr class="form-divider" />
+
+            <!-- Pricing Calculation -->
+            <div class="pricing-summary">
+              <div class="pricing-row">
+                <span>Harga Satuan:</span>
+                <span id="price-unit-display">Rp 0</span>
+              </div>
+              <div class="pricing-row">
+                <span>Jumlah:</span>
+                <span id="price-qty-display">1 Unit</span>
+              </div>
+              <div class="pricing-row">
+                <span>Ongkos Kirim:</span>
+                <span class="free-shipping">Gratis Ongkir</span>
+              </div>
+              <hr class="pricing-divider" />
+              <div class="pricing-row total-row">
+                <span>Total Pembayaran:</span>
+                <span id="price-total-display">Rp 0</span>
+              </div>
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary btn-block"
+              id="btn-confirm-purchase"
+            >
+              <i class="fa-solid fa-shield-check"></i> Konfirmasi Pembelian
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- MODAL POPUP: SUKSES NOTIFIKASI -->
+    <div class="modal-overlay" id="success-modal">
+      <div class="modal-card success-modal-card">
+        <div class="success-animation">
+          <div class="success-checkmark">
+            <div class="check-icon">
+              <span class="icon-line line-tip"></span>
+              <span class="icon-line line-long"></span>
+              <div class="icon-circle"></div>
+              <div class="icon-fix"></div>
+            </div>
+          </div>
+        </div>
+
+        <h3 class="success-title">Pembelian Berhasil!</h3>
+        <p class="success-desc">
+          Terima kasih! Pesanan Anda berhasil dibuat. Tim kami akan segera
+          menghubungi Anda melalui WhatsApp untuk memproses pengiriman.
+        </p>
+
+        <div class="success-details-summary">
+          <p>
+            Nomor Invoice:
+            <strong id="success-invoice-num">#TS-20260615-01</strong>
+          </p>
+          <p>
+            Produk: <span id="success-product-name">ASUS ROG Zephyrus G14</span>
+          </p>
+          <p>
+            Total:
+            <strong id="success-total-price" class="neon-text"
+              >Rp 14.800.000</strong
+            >
+          </p>
+          <p>
+            Metode Pembayaran:
+            <span id="success-payment-method">Transfer BCA</span>
+          </p>
+        </div>
+
+        <button class="btn btn-primary" id="success-close-btn">Selesai</button>
+      </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+  </body>
+</html>
